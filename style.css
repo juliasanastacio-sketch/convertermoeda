@@ -1,0 +1,113 @@
+body{
+background-image: url(background.jpg);
+}  
+
+#geral{
+    background-color: #00525291;
+    width: 450px;
+    height: 260px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 250px;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.493);
+}
+
+h1{
+    color:rgb(230, 216, 198);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+select{
+    margin-bottom: 15px;
+    width: 190px;
+    height: 25px;
+    border-radius: 5px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 11pt;
+    color: #013131;
+    border: 2px solid #022929;
+    outline: 10px;
+    
+    
+}
+
+select:focus{
+    margin-bottom: 15px;
+    width: 190px;
+    height: 25px;
+    border-radius: 5px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 11pt;
+    color: #013131;
+    border: 2px solid #98bbb9; 
+    outline: 10px;
+    
+    
+}
+
+input{
+    width: 190px;
+    height: 25px;
+    text-align: center;
+    border-radius: 5px;
+    outline: 10px;
+    border: 2px solid #022929;
+    font-size: 11pt;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+
+}
+
+input:focus{
+    width: 190px;
+    height: 25px;
+    text-align: center;
+    border-radius: 5px;
+    outline: 10px;
+    border: 2px solid #98bbb9;
+    font-size: 11pt;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+
+}
+
+button{
+    width: 100px;
+    border-radius: 5px;
+    border: 2px solid #013131;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 11pt;
+    
+}
+
+button:hover{
+    background-color: #022929;
+    width: 100px;
+    border-radius: 5px;
+    border: 2px solid #013131;
+    color: rgb(230, 216, 198);
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 11pt;
+}
+
+
+
+
+#result{
+text-align: center;
+background-color: #98bbb9;
+width: 210px;
+margin-left: auto;
+margin-right: auto;
+border-radius: 5px;
+border: 2px solid #013131;
+color: #013131;
+font-size: 13pt;
+
+}
+
